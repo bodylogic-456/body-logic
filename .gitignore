@@ -1,0 +1,24 @@
+# Safety net: keeps private or sensitive files out of GitHub.
+# This is a backup. The main rule is: never put these files in this folder at all.
+
+# Spreadsheets and exports that may contain client details
+*.xlsx
+*.xls
+*.csv
+*.ods
+
+# Documents that could hold client information
+*.pdf
+*.doc
+*.docx
+
+# Clearly named private material
+*client*
+*patient*
+*medical*
+*private*
+*.env
+
+# Computer clutter
+.DS_Store
+Thumbs.db
