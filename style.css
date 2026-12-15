@@ -1,0 +1,31 @@
+:root{--navy:#12304a;--teal:#1f8a8a;--mint:#e8f5f3;--text:#22303c;--grey:#5b6b78;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--text);line-height:1.65;background:var(--white)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:var(--white);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px}
+.brand{color:var(--white);font-weight:700;font-size:1.25rem;text-decoration:none}
+.brand span{color:#7fd6cf}
+nav a{color:var(--white);text-decoration:none;margin-left:20px;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.active{border-bottom-color:#7fd6cf}
+#menu-btn{display:none;background:none;border:1px solid #7fd6cf;color:var(--white);padding:6px 12px;border-radius:6px;font-size:1rem}
+.hero{background:linear-gradient(135deg,var(--navy),var(--teal));color:var(--white);padding:70px 0}
+.hero h1{font-size:2.3rem;margin:0 0 12px;line-height:1.2}
+.hero p{font-size:1.15rem;max-width:620px;margin:0 0 24px}
+.btn{display:inline-block;background:var(--white);color:var(--navy);font-weight:700;padding:12px 24px;border-radius:8px;text-decoration:none;margin:4px 8px 4px 0}
+.btn.alt{background:var(--teal);color:var(--white)}
+section{padding:48px 0}
+section.tint{background:var(--mint)}
+h2{color:var(--navy);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--white);border:1px solid #d6e4e2;border-radius:12px;padding:22px}
+.card h3{margin-top:0;color:var(--teal)}
+.note{background:#fff8e6;border-left:4px solid #e0a800;padding:14px 18px;border-radius:6px;font-size:.95rem}
+footer{background:var(--navy);color:#cfe0ea;padding:30px 0;font-size:.9rem}
+footer a{color:#7fd6cf}
+@media(max-width:700px){
+#menu-btn{display:block}
+nav{display:none;position:absolute;top:62px;left:0;right:0;background:var(--navy);padding:10px 20px 16px}
+nav.open{display:block}
+nav a{display:block;margin:0;padding:10px 0}
+.hero h1{font-size:1.8rem}}
